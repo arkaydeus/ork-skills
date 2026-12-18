@@ -2,7 +2,7 @@
 
 Ork's software engineering skills for Claude Code, Codex, Cursor, Grok Build and other agents that read the Agent Skills format.
 
-The set is twenty-five skills. Ten run only when you name them. Fifteen fire from their descriptions when the work matches. They share a small set of artefacts in the *target* project, not in this repository: `docs/decisions/`, `docs/plans/`, `docs/handoffs/` and `docs/terms.md`.
+The set is twenty-six skills. Ten run only when you name them. Sixteen fire from their descriptions when the work matches. They share a small set of artefacts in the *target* project, not in this repository: `docs/decisions/`, `docs/plans/`, `docs/handoffs/` and `docs/terms.md`.
 
 There is no install script and no per-tool plugin tree. Install with the [skills CLI](https://github.com/vercel-labs/skills). Tool names differ by harness; see [docs/tool-mapping.md](docs/tool-mapping.md).
 
@@ -35,6 +35,7 @@ There is no install script and no per-tool plugin tree. Install with the [skills
 | `security-supply-chain` | Auto | Lockfiles, typosquats, install scripts, Actions |
 | `security-threat-model` | Auto | Assets, actors, boundaries, STRIDE, checklist |
 | `website-audit` | Auto | Live-URL pass/warn/fail launch and SEO report with fixes |
+| `motion` | Auto | Code-first animation: seekable `render(t)`, frame capture, ffmpeg encode |
 
 User-invoked skills say so in their `description` and should not be started unless you named them. Auto skills carry the when-to-use text the agent matches against.
 
@@ -62,12 +63,13 @@ npx skills add arkaydeus/ork-skills --skill security
 
 Add each sibling the same way (`--skill security-review`, `security-audit`, `security-scan`, `security-supply-chain`, `security-threat-model`) or install the whole set as above.
 
-`unslop`, `bun-testing`, or `website-audit` only:
+`unslop`, `bun-testing`, `website-audit`, or `motion` only:
 
 ```bash
 npx skills add arkaydeus/ork-skills --skill unslop
 npx skills add arkaydeus/ork-skills --skill bun-testing
 npx skills add arkaydeus/ork-skills --skill website-audit
+npx skills add arkaydeus/ork-skills --skill motion
 ```
 
 Add `-g` to install for your user rather than the current repo. Use skills CLI 1.7.2 or later if you need `-a grok`. The CLI copies or links each `skills/<name>/` folder into the agent directories it knows about: `.grok/skills/` for Grok Build, `.claude/skills/` for Claude Code, and `.agents/skills/` for Cursor and Codex.
