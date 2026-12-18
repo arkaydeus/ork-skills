@@ -59,6 +59,8 @@ SOFTWARE.
 
 `website-audit` credits [Florence (@flxrnc)](https://x.com/flxrnc) and [damkin (@damkina7)](https://x.com/damkina7).
 
+`motion` (`skills/motion/SKILL.md` and its ten files in `skills/motion/references/`) is also moved unchanged from arkaydeus/skills, under MIT. It credits Florence and damkin for the two X articles it draws on; the titles and links are listed at the foot of each file.
+
 ## Matt Pocock's skills
 
 - Project: [mattpocock/skills](https://github.com/mattpocock/skills)
